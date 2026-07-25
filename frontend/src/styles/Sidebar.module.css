@@ -1,0 +1,12 @@
+.sidebar { width: 252px; flex: 0 0 252px; display: flex; flex-direction: column; padding: 22px 14px 18px; border-right: 1px solid rgba(151, 176, 226, .12); background: rgba(14, 21, 38, .78); }
+.brand { display: flex; align-items: center; gap: 10px; padding: 0 6px; }
+.brandMark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, #9c82ff, #5d8df4); box-shadow: 0 8px 18px rgba(91, 112, 225, .25); color: #fff; font-family: Inter, ui-sans-serif, sans-serif; font-weight: 800; }
+.brandName { color: #edf2ff; font-family: Inter, ui-sans-serif, sans-serif; font-size: .88rem; font-weight: 700; letter-spacing: -.02em; }
+.newChat { display: flex; align-items: center; gap: 10px; width: 100%; margin-top: 28px; padding: 11px 12px; border: 1px solid rgba(158, 176, 220, .15); border-radius: 11px; background: rgba(255, 255, 255, .025); color: #cad5ec; font-size: .81rem; text-align: left; transition: transform .2s ease, border-color .2s ease, background .2s ease, color .2s ease; }
+.newChat span:first-child { display: grid; place-items: center; width: 19px; height: 19px; border-radius: 50%; background: #253452; color: #dce8ff; font-size: 1.1rem; line-height: 1; }
+.newChat:hover { transform: translateY(-1px); border-color: rgba(160, 144, 255, .5); background: rgba(125, 103, 239, .12); color: #f1eeff; }
+.placeholder { margin: 82px 7px 0; padding: 13px 10px; border-radius: 10px; color: #8292b2; font-size: .78rem; line-height: 1.55; text-align: center; }
+.placeholder p { margin: 0; }
+.footer { display: flex; align-items: center; gap: 7px; margin: auto 6px 0; color: #71819f; font-size: .7rem; }
+.onlineDot { width: 6px; height: 6px; border-radius: 50%; background: #62d8a4; box-shadow: 0 0 0 3px rgba(98, 216, 164, .1); }
+@media (max-width: 700px) { .sidebar { width: 58px; flex-basis: 58px; align-items: center; padding: 18px 10px; } .brand { padding: 0; } .brandName, .newChat span:last-child, .placeholder, .footer { display: none; } .newChat { width: 38px; height: 38px; justify-content: center; padding: 0; } }
